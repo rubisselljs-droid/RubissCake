@@ -7,5 +7,8 @@ export default defineConfig({
   devtools: {
     apply: "serve",
   },
+  resolve: {
+    dedupe: ["react", "react-dom"],
+  },
   plugins: [react(), tailwindcss()],
 });
